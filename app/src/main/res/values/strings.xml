@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="btn_0" translatable="false">0</string>
+    <string name="btn_1" translatable="false">1</string>
+    <string name="btn_2" translatable="false">2</string>
+    <string name="btn_3" translatable="false">3</string>
+    <string name="btn_4" translatable="false">4</string>
+    <string name="btn_5" translatable="false">5</string>
+    <string name="btn_6" translatable="false">6</string>
+    <string name="btn_7" translatable="false">7</string>
+    <string name="btn_8" translatable="false">8</string>
+    <string name="btn_9" translatable="false">9</string>
+    <string name="btn_decimal" translatable="false">.</string>
+    <string name="btn_sumar" translatable="false">+</string>
+    <string name="btn_restar" translatable="false">−</string>
+    <string name="btn_multiplicar" translatable="false">×</string>
+    <string name="btn_dividir" translatable="false">÷</string>
+    <string name="btn_igual" translatable="false">=</string>
+    <string name="btn_borrar" translatable="false">⌫</string>
+    <string name="btn_porcentaje" translatable="false">%</string>
+    <string name="btn_signo" translatable="false">±</string>
+    <string name="btn_pi" translatable="false">π</string>
+    <string name="btn_e" translatable="false">e</string>
+    <string name="btn_sin" translatable="false">sin</string>
+    <string name="btn_cos" translatable="false">cos</string>
+    <string name="btn_tan" translatable="false">tan</string>
+    <string name="btn_ln" translatable="false">ln</string>
+    <string name="btn_log" translatable="false">log</string>
+    <string name="btn_inverso" translatable="false">1/x</string>
+    <string name="btn_cuadrado" translatable="false">x²</string>
+    <string name="btn_potencia" translatable="false">xʸ</string>
+    <string name="btn_raiz" translatable="false">√</string>
+    <string name="btn_factorial" translatable="false">x!</string>
+    <string name="btn_absoluto" translatable="false">|x|</string>
+    <string name="btn_diez_x" translatable="false">10ˣ</string>
+    <string name="btn_limpiar" translatable="false">AC</string>
+    <string name="btn_grados">Grad</string>
+    <string name="btn_radianes">Rad</string>
+    <string name="modo_grados">Grados</string>
+    <string name="modo_radianes">Radianes</string>
+    <string name="desc_borrar">Borrar último dígito</string>
+</resources>

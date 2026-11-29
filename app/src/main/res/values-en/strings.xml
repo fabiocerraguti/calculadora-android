@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="btn_grados">Deg</string>
+    <string name="btn_radianes">Rad</string>
+    <string name="modo_grados">Degrees</string>
+    <string name="modo_radianes">Radians</string>
+    <string name="desc_borrar">Delete last digit</string>
+</resources>

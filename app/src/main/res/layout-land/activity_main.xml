@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:orientation="vertical"
+    android:padding="8dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1.5"
+        android:gravity="bottom"
+        android:orientation="vertical"
+        android:paddingHorizontal="12dp">
+
+        <TextView
+            android:id="@+id/textoModo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/modo_grados"
+            android:textColor="@color/operador"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/textoOperacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:maxLines="1"
+            android:textColor="@color/texto_secundario"
+            android:textSize="18sp" />
+
+        <TextView
+            android:id="@+id/textoResultado"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            app:autoSizeMaxTextSize="40sp"
+            app:autoSizeMinTextSize="20sp"
+            app:autoSizeTextType="uniform"
+            android:gravity="end"
+            android:maxLines="1"
+            android:text="@string/btn_0"
+            android:textColor="@color/texto"
+            android:textSize="40sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="3.5"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnModo"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_grados" />
+
+            <Button
+                android:id="@+id/btnPi"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_pi" />
+
+            <Button
+                android:id="@+id/btnE"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_e" />
+
+            <Button
+                android:id="@+id/btnLimpiar"
+                style="@style/BotonFuncion"
+                android:text="@string/btn_limpiar"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnBorrar"
+                style="@style/BotonFuncion"
+                android:text="@string/btn_borrar"
+                android:contentDescription="@string/desc_borrar"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnPorcentaje"
+                style="@style/BotonFuncion"
+                android:text="@string/btn_porcentaje"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnDividir"
+                style="@style/BotonOperador"
+                android:text="@string/btn_dividir"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnSin"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_sin" />
+
+            <Button
+                android:id="@+id/btnCos"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_cos" />
+
+            <Button
+                android:id="@+id/btnTan"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_tan" />
+
+            <Button
+                android:id="@+id/btn7"
+                style="@style/BotonNumero"
+                android:text="@string/btn_7"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn8"
+                style="@style/BotonNumero"
+                android:text="@string/btn_8"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn9"
+                style="@style/BotonNumero"
+                android:text="@string/btn_9"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnMultiplicar"
+                style="@style/BotonOperador"
+                android:text="@string/btn_multiplicar"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnLn"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_ln" />
+
+            <Button
+                android:id="@+id/btnLog"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_log" />
+
+            <Button
+                android:id="@+id/btnDiezX"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_diez_x" />
+
+            <Button
+                android:id="@+id/btn4"
+                style="@style/BotonNumero"
+                android:text="@string/btn_4"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn5"
+                style="@style/BotonNumero"
+                android:text="@string/btn_5"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn6"
+                style="@style/BotonNumero"
+                android:text="@string/btn_6"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnRestar"
+                style="@style/BotonOperador"
+                android:text="@string/btn_restar"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCuadrado"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_cuadrado" />
+
+            <Button
+                android:id="@+id/btnPotencia"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_potencia" />
+
+            <Button
+                android:id="@+id/btnRaiz"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_raiz" />
+
+            <Button
+                android:id="@+id/btn1"
+                style="@style/BotonNumero"
+                android:text="@string/btn_1"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn2"
+                style="@style/BotonNumero"
+                android:text="@string/btn_2"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn3"
+                style="@style/BotonNumero"
+                android:text="@string/btn_3"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnSumar"
+                style="@style/BotonOperador"
+                android:text="@string/btn_sumar"
+                android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnFactorial"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_factorial" />
+
+            <Button
+                android:id="@+id/btnInverso"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_inverso" />
+
+            <Button
+                android:id="@+id/btnAbsoluto"
+                style="@style/BotonCientifico"
+                android:text="@string/btn_absoluto" />
+
+            <Button
+                android:id="@+id/btnSigno"
+                style="@style/BotonNumero"
+                android:text="@string/btn_signo"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btn0"
+                style="@style/BotonNumero"
+                android:text="@string/btn_0"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnDecimal"
+                style="@style/BotonNumero"
+                android:text="@string/btn_decimal"
+                android:textSize="22sp" />
+
+            <Button
+                android:id="@+id/btnIgual"
+                style="@style/BotonOperador"
+                android:text="@string/btn_igual"
+                android:textSize="24sp" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

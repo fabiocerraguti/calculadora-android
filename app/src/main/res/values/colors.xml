@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo">#FF101418</color>
+    <color name="texto">#FFFFFFFF</color>
+    <color name="texto_secundario">#FF9AA3AD</color>
+    <color name="numero">#FF2B3138</color>
+    <color name="funcion">#FF5A626B</color>
+    <color name="operador">#FFFF9F0A</color>
+    <color name="cientifico">#FF1E242A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
